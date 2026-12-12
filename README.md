@@ -87,7 +87,7 @@ Custom adjustments can be made via the UI or directly in `config/settings.json`:
 
 ### Prerequisites
 - Windows 10 or 11 (64-bit)
-- Node.js 20+
+- Node.js 22+
 - Python 3.11+
 - USB or integrated webcam
 
