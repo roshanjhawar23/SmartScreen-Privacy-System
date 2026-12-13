@@ -5,7 +5,6 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://github.com/roshanjhawar23/SmartScreen-Privacy-System)
 [![Tests](https://github.com/roshanjhawar23/SmartScreen-Privacy-System/actions/workflows/tests.yml/badge.svg)](https://github.com/roshanjhawar23/SmartScreen-Privacy-System/actions/workflows/tests.yml)
-[![Latest Release](https://img.shields.io/github/v/release/roshanjhawar23/SmartScreen-Privacy-System?color=blue)](https://github.com/roshanjhawar23/SmartScreen-Privacy-System/releases)
 
 ---
 
@@ -46,9 +45,20 @@ flowchart LR
 ## Getting Started
 
 ### Installation
-1. Download `SmartScreen-Privacy-Suite-Setup.exe` from the [Latest Release](https://github.com/roshanjhawar23/SmartScreen-Privacy-System/releases).
-2. Run the installer.
-   > **Note on Windows SmartScreen**: Because binaries are not signed with an expensive EV certificate, Windows Defender SmartScreen may display an "Unknown Publisher" warning. Click **More info** &rarr; **Run anyway**.
+
+A packaged installer has not been published yet, so run it from source (about five minutes):
+
+```powershell
+git clone https://github.com/roshanjhawar23/SmartScreen-Privacy-System.git
+cd SmartScreen-Privacy-System
+npm install
+pip install -r backend/requirements.txt
+npm start
+```
+
+To build your own Windows installer, run `npm run build`. It packages the Python vision engine and produces an NSIS installer in `dist/`. Unsigned builds may trigger a Windows Defender SmartScreen "Unknown Publisher" warning: choose **More info** then **Run anyway**.
+
+The face models (YuNet and SFace) are included in `models/`; see `models/README.md` for their sources.
 
 ### First Run
 1. Launch the app from the Start Menu or System Tray.
