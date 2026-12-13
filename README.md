@@ -46,7 +46,9 @@ flowchart LR
 
 ### Installation
 
-A packaged installer has not been published yet, so run it from source (about five minutes):
+**Installer:** download `SmartScreen Privacy Suite Setup` from the [latest release](https://github.com/roshanjhawar23/SmartScreen-Privacy-System/releases/latest) and run it. The build is unsigned, so Windows may show an "Unknown publisher" warning.
+
+**From source** (about five minutes):
 
 ```powershell
 git clone https://github.com/roshanjhawar23/SmartScreen-Privacy-System.git

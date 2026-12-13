@@ -1,6 +1,6 @@
 {
   "name": "smartscreen-privacy-suite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Local-first webcam privacy screen for Windows",
   "main": "electron/main.js",
   "scripts": {
