@@ -35,6 +35,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt pyinstaller
 
+      - name: Make sure the Electron binary is present
+        run: node node_modules/electron/install.js
+
       - name: Build installer
         run: npm run build
 
