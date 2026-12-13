@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.1 — 2026-12-13
+### Fixed
+- CI now runs the test suite on Node 22, so the `tests/**/*.test.js` glob resolves and the Tests badge is green.
+
+### Added
+- GitHub Actions release workflow that builds the PyInstaller AI service and the NSIS installer on Windows,
+  and publishes the installer when a `v*` tag is pushed.
+
+### Changed
+- README install instructions describe running from source and building the installer, and link to Releases.
+
 ## 1.0.0 — 2026-10-17
 First public release. Windows 10/11, CPU-only, offline.
 
