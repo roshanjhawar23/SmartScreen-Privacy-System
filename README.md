@@ -1,5 +1,5 @@
 # <img src="assets/icon.png" width="32" height="32" alt="SmartScreen Icon" style="vertical-align: middle;" /> SmartScreen Privacy Suite
-
+>![How SmartScreen works (illustration)](docs/images/smartscreen-demo.gif)
 > Local-first webcam privacy screen and automated physical presence protection for Windows 10 and 11.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
